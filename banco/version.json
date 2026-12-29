@@ -1,9 +1,8 @@
-
 {
   "code": 2,
   "name": "1.1",
   "file": "orisepay-2.pck",
-  "size": 125961,
-  "sha256": "d61d355c22c5a96ad7824f02162885bf8b946b19df3200a39ca1bc161f7c097b",
+  "size": 125665,
+  "sha256": "7d310cef17327537d95864c853ec1aea528ae29fe9b47235c205af5cebf99bc8",
   "notes": "1.1: nuevo diseño"
 }
