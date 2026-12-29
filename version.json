@@ -1,1 +1,1 @@
-{"code": 22, "name": "3.22 beta", "file": "boundhop-22.pck", "size": 6343343, "sha256": "69db3f33f86ad7032c0929a847b60fb3886be9241bcf33d5da3bdf71754e1338", "min_apk": 9, "notes": "3.22: ahora 100 monedas = 1 Oris"}
+{"code":21,"name":"3.21 beta","file":"boundhop-21.pck","size":6340208,"sha256":"cc2781cafe821a2b20e600e65302b60624d5ef6b010b934dc11b060a7f3b2d50","min_apk":9,"notes":"3.21: paga con Orise Pay"}
