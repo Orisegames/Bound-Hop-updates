@@ -1,5 +1,13 @@
 [
  {
+  "code": 25,
+  "name": "3.25",
+  "file": "boundhop-25.pck",
+  "size": 6826090,
+  "sha256": "925bbb564337ba9d10f78ad71b0b57d1251c13994ca639495ca57430827c889f",
+  "notes": "Salas online"
+ },
+ {
   "code": 24,
   "name": "3.24",
   "file": "boundhop-24.pck",
