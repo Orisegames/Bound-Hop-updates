@@ -1,8 +1,1 @@
-{
-  "code": 2,
-  "name": "1.1",
-  "file": "orisepay-2.pck",
-  "size": 125665,
-  "sha256": "7d310cef17327537d95864c853ec1aea528ae29fe9b47235c205af5cebf99bc8",
-  "notes": "1.1: nuevo diseño"
-}
+{"code": 3, "name": "1.2", "file": "orisepay-3.pck", "size": 172730, "sha256": "3408279e08b2f5aa7aea4b3c502490d96b954167e4989f6afcdd2da237a979cf", "notes": "1.2: nuevo inicio, logo y bloqueo con PIN o patrón"}
