@@ -1,5 +1,13 @@
 [
  {
+  "code": 27,
+  "name": "3.27",
+  "file": "boundhop-27.pck",
+  "size": 6558794,
+  "sha256": "056d7df69ead328584fc6fb33ecbb4aa94d796ce3fbb56b9875263a33aacfdb9",
+  "notes": "Arreglo de Oris"
+ },
+ {
   "code": 26,
   "name": "3.26",
   "file": "boundhop-26.pck",

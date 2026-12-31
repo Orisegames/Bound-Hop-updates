@@ -1,1 +1,1 @@
-{"code": 3, "name": "1.2", "file": "orisepay-3.pck", "size": 172730, "sha256": "3408279e08b2f5aa7aea4b3c502490d96b954167e4989f6afcdd2da237a979cf", "notes": "1.2: nuevo inicio, logo y bloqueo con PIN o patrón"}
+{"code": 4, "name": "1.3", "file": "orisepay-4.pck", "size": 173850, "sha256": "b3ae089150c7169cb8892c448a20f93a21ad190591619ae895502974ea98e9c0", "notes": "1.3: saldo con céntimos y regalo por la app nueva"}
