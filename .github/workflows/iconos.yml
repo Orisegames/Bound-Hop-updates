@@ -1,0 +1,38 @@
+name: Sacar iconos de los APK
+on:
+  push:
+    paths: ['**.apk', '.github/workflows/iconos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  iconos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extraer iconos
+        run: |
+          cat > /tmp/iconos.py <<'PY'
+          import glob, os, re, subprocess, zipfile
+          aapt = (sorted(glob.glob(os.environ.get('ANDROID_HOME', '') + '/build-tools/*/aapt')) or ['aapt'])[-1]
+          for apk in glob.glob('**/*.apk', recursive=True):
+              try:
+                  info = subprocess.run([aapt, 'dump', 'badging', apk], capture_output=True, text=True, errors='ignore').stdout
+                  z = zipfile.ZipFile(apk)
+                  c = [n for n in z.namelist() if re.match(r'res/(mipmap|drawable)[^/]*/(ic_launcher|icon|app_icon)\.(png|webp)$', n)]
+                  if c:
+                      icono = max(c, key=lambda n: z.getinfo(n).file_size)
+                  else:
+                      icono = re.findall(r"application-icon-\d+:'([^']+\.(?:png|webp))'", info)[-1]
+                  open(apk[:-4] + '.png', 'wb').write(z.read(icono))
+                  print('OK', apk, icono)
+              except Exception as e:
+                  print('Sin icono:', apk, e)
+          PY
+          python3 /tmp/iconos.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -- '*.png'
+          git diff --cached --quiet || (git commit -m "Actualizar iconos" && git push)
